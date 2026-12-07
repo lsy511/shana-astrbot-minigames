@@ -1,0 +1,5 @@
+name: astrbot_plugin_shana_feihualing
+desc: QQ 私聊本地飞花令小游戏，防篡改物理拼接、支持严格/休闲双模式、赛后夏娜点评与近期对局感知。
+version: 0.3.0
+author: Shana project
+astrbot_version: ">=4.29.0"

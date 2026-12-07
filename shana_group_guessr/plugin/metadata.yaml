@@ -1,0 +1,5 @@
+name: astrbot_plugin_shana_group_guessr
+desc: QQ 群聊猜角色合作局，程序判定和计分，局后单次模型点评。
+version: 0.1.1
+author: Shana project
+astrbot_version: ">=4.29.0"

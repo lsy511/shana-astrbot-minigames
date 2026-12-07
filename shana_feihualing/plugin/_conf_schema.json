@@ -1,0 +1,32 @@
+{
+  "enabled": {
+    "description": "启用私聊飞花令小游戏",
+    "type": "bool",
+    "default": false
+  },
+  "allowed_users": {
+    "description": "允许使用飞花令的私聊 QQ 号。留空列表时允许所有私聊用户。",
+    "type": "list",
+    "default": []
+  },
+  "default_mode": {
+    "description": "默认校验模式：strict（严格查库）或 casual（休闲放宽）",
+    "type": "string",
+    "default": "strict"
+  },
+  "timeout_seconds": {
+    "description": "无操作自动结束的超时秒数（默认 300 秒）",
+    "type": "int",
+    "default": 300
+  },
+  "turn_provider_id": {
+    "description": "每回合生成一句夏娜过渡语的供应源 ID（程序物理拼接数据库原诗确保零篡改）；留空则纯程序回复。",
+    "type": "string",
+    "default": "shana-gemini-3.8-flash-group-low"
+  },
+  "review_provider_id": {
+    "description": "赛后一次短评使用的供应源 ID，留空则仅输出程序结算。",
+    "type": "string",
+    "default": "shana-gemini-3.8-flash-fallback"
+  }
+}

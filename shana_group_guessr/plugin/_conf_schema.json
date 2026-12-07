@@ -1,0 +1,17 @@
+{
+  "enabled": {
+    "description": "启用 QQ 群猜角色",
+    "type": "bool",
+    "default": false
+  },
+  "allowed_groups": {
+    "description": "允许开局的 QQ 群号。空列表时不处理任何群。",
+    "type": "list",
+    "default": []
+  },
+  "review_provider_id": {
+    "description": "赛后一次短评使用的供应源 ID，留空则仅输出程序结算。",
+    "type": "string",
+    "default": "shana-gemini-3.8-flash-fallback"
+  }
+}
